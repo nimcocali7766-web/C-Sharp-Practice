@@ -1,0 +1,11 @@
+D:\C##\first-exaple\StudentInformations\StudentInformations\bin\Debug\StudentInformations.exe.config
+D:\C##\first-exaple\StudentInformations\StudentInformations\bin\Debug\StudentInformations.exe
+D:\C##\first-exaple\StudentInformations\StudentInformations\bin\Debug\StudentInformations.pdb
+D:\C##\first-exaple\StudentInformations\StudentInformations\obj\Debug\StudentInformations.csproj.AssemblyReference.cache
+D:\C##\first-exaple\StudentInformations\StudentInformations\obj\Debug\StudentInformations.Form1.resources
+D:\C##\first-exaple\StudentInformations\StudentInformations\obj\Debug\StudentInformations.Properties.Resources.resources
+D:\C##\first-exaple\StudentInformations\StudentInformations\obj\Debug\StudentInformations.csproj.GenerateResource.cache
+D:\C##\first-exaple\StudentInformations\StudentInformations\obj\Debug\StudentInformations.csproj.CoreCompileInputs.cache
+D:\C##\first-exaple\StudentInformations\StudentInformations\obj\Debug\StudentInformations.exe
+D:\C##\first-exaple\StudentInformations\StudentInformations\obj\Debug\StudentInformations.pdb
+D:\C##\first-exaple\StudentInformations\StudentInformations\obj\Debug\StudentInformations.exe.config
