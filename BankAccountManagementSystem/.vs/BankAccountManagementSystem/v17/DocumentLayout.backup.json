@@ -1,0 +1,103 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C##\\first-exaple\\BankAccountManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2AB9A5CF-12F9-40C6-816E-718331B725CD}|BankAccountManagementSystem\\BankAccountManagementSystem.csproj|D:\\C##\\first-exaple\\BankAccountManagementSystem\\bankaccountmanagementsystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AB9A5CF-12F9-40C6-816E-718331B725CD}|BankAccountManagementSystem\\BankAccountManagementSystem.csproj|solutionrelative:bankaccountmanagementsystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AB9A5CF-12F9-40C6-816E-718331B725CD}|BankAccountManagementSystem\\BankAccountManagementSystem.csproj|d:\\c##\\first-exaple\\bankaccountmanagementsystem\\bankaccountmanagementsystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2AB9A5CF-12F9-40C6-816E-718331B725CD}|BankAccountManagementSystem\\BankAccountManagementSystem.csproj|solutionrelative:bankaccountmanagementsystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AB9A5CF-12F9-40C6-816E-718331B725CD}|BankAccountManagementSystem\\BankAccountManagementSystem.csproj|d:\\c##\\first-exaple\\bankaccountmanagementsystem\\bankaccountmanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AB9A5CF-12F9-40C6-816E-718331B725CD}|BankAccountManagementSystem\\BankAccountManagementSystem.csproj|solutionrelative:bankaccountmanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AB9A5CF-12F9-40C6-816E-718331B725CD}|BankAccountManagementSystem\\BankAccountManagementSystem.csproj|d:\\c##\\first-exaple\\bankaccountmanagementsystem\\bankaccountmanagementsystem\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{2AB9A5CF-12F9-40C6-816E-718331B725CD}|BankAccountManagementSystem\\BankAccountManagementSystem.csproj|solutionrelative:bankaccountmanagementsystem\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AB9A5CF-12F9-40C6-816E-718331B725CD}|BankAccountManagementSystem\\BankAccountManagementSystem.csproj|d:\\c##\\first-exaple\\bankaccountmanagementsystem\\bankaccountmanagementsystem\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AB9A5CF-12F9-40C6-816E-718331B725CD}|BankAccountManagementSystem\\BankAccountManagementSystem.csproj|solutionrelative:bankaccountmanagementsystem\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\C##\\first-exaple\\BankAccountManagementSystem\\BankAccountManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "BankAccountManagementSystem\\Program.cs",
+              "ToolTip": "D:\\C##\\first-exaple\\BankAccountManagementSystem\\BankAccountManagementSystem\\Program.cs",
+              "RelativeToolTip": "BankAccountManagementSystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T22:01:08.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.resx",
+              "DocumentMoniker": "D:\\C##\\first-exaple\\BankAccountManagementSystem\\BankAccountManagementSystem\\Form1.resx",
+              "RelativeDocumentMoniker": "BankAccountManagementSystem\\Form1.resx",
+              "ToolTip": "D:\\C##\\first-exaple\\BankAccountManagementSystem\\BankAccountManagementSystem\\Form1.resx",
+              "RelativeToolTip": "BankAccountManagementSystem\\Form1.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-12-26T22:01:04.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "D:\\C##\\first-exaple\\BankAccountManagementSystem\\BankAccountManagementSystem\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "BankAccountManagementSystem\\Form1.Designer.cs",
+              "ToolTip": "D:\\C##\\first-exaple\\BankAccountManagementSystem\\BankAccountManagementSystem\\Form1.Designer.cs",
+              "RelativeToolTip": "BankAccountManagementSystem\\Form1.Designer.cs",
+              "ViewState": "AgIAAAIBAAAAAAAAAAAQwAIBAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T22:00:56.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\C##\\first-exaple\\BankAccountManagementSystem\\BankAccountManagementSystem\\Form1.cs",
+              "RelativeDocumentMoniker": "BankAccountManagementSystem\\Form1.cs",
+              "ToolTip": "D:\\C##\\first-exaple\\BankAccountManagementSystem\\BankAccountManagementSystem\\Form1.cs",
+              "RelativeToolTip": "BankAccountManagementSystem\\Form1.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAcwGQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T21:31:57.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\C##\\first-exaple\\BankAccountManagementSystem\\BankAccountManagementSystem\\Form1.cs",
+              "RelativeDocumentMoniker": "BankAccountManagementSystem\\Form1.cs",
+              "ToolTip": "D:\\C##\\first-exaple\\BankAccountManagementSystem\\BankAccountManagementSystem\\Form1.cs [Design]",
+              "RelativeToolTip": "BankAccountManagementSystem\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T20:30:45.558Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
